@@ -1,0 +1,27 @@
+{
+  "task_id": "0x8e416ba0f3e473d2dddc7f7afc03ca35ab12b95972818808e9eff0d1e98e31fb",
+  "target": "Open WebUI",
+  "profile": "open-webui-taskmarket-readonly-v1",
+  "container": "bobby-tm-8e416ba0-exec",
+  "started_at": "2026-08-12T16:38:36.499850096Z",
+  "finished_at": "2026-08-12T16:38:36.935451843Z",
+  "exit_code": 0,
+  "oom_killed": false,
+  "network_mode": "none",
+  "root_filesystem_read_only": true,
+  "packet_volume_read_only": true,
+  "host_mounts": [],
+  "credentials_provided": [],
+  "tests_run": 5,
+  "tests_passed": 5,
+  "tests_failed": 0,
+  "unexpected_artifacts": [],
+  "github_publication_performed": false,
+  "taskmarket_submission_performed": false,
+  "verified_packet_hashes": {
+    "taskmarket_tool.py": "d190e3fdb84e21108fad772ecab0d5c515488bf799a6cdd95fcfc350c4e85b4a",
+    "test_taskmarket_tool.py": "eebf37dd27597fd4aad877b74ccc59d31be56b4f9725faf9b8e87e769f2d6567",
+    "README.md": "15b6df64f87f6fd378f5b5472c205503e628103f015dc4ddb49a34357e5d263d",
+    "EXECUTION-MANIFEST.json": "b2f5eb0aa3bfe0eb1f63d14cb8c725333816ccdb22f6c14155bf637cd42cadb8"
+  }
+}
